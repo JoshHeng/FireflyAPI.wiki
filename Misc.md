@@ -2,7 +2,7 @@
 ## Get School Host
 ### Request
 **GET** request to `https://appgateway.fireflysolutions.co.uk/appgateway/school/{ School Code }`
-* **School Code** - Code for the Firefly instance provided by the school. Needed to login to the app. Typically all capital letters.
+* **School Code** - String - Code for the Firefly instance provided by the school. Needed to login to the app. Typically all capital letters.
 
 ### Response
 ```xml
@@ -13,12 +13,12 @@
 	<installationId>{ Installation ID }</installationId>
 </response>
 ```
-* **Exists** - Whether the school code exists
-* **Enabled** - Whether the instance is enabled
-* **School Name** - Name of the school
-* **SSL** - Whether the host supports SSL
-* **Host** - The host / base API endpoint
-* **Installation ID** - The ID of the installation
+* **Exists** - Boolean - Whether the school code exists
+* **Enabled** - Boolean - Whether the instance is enabled
+* **School Name** - String - Name of the school
+* **SSL** - Boolean - Whether the host supports SSL
+* **Host** - String - The host / base API endpoint
+* **Installation ID** - Integer - The ID of the installation
 
 ## Get API Version
 ### Request
@@ -33,7 +33,7 @@
 	<incrementVersion>{ Increment Version }</incrementVersion>
 </version>
 ```
-* **Using Firefly 6** - Whether the instance uses Firefly version 6
-* **Major Version** - The major version of the instance (i.e. **X**.x.x)
-* **Minor Version** - The minor version of the instance (i.e. x.**X**.x)
-* **Increment Version** - The increment version of the instance (i.e. x.x.**X** )
+* **Using Firefly 6** - Boolean - Whether the instance uses Firefly version 6
+* **Major Version** - Integer - The major version of the instance (i.e. **X**.x.x)
+* **Minor Version** - Integer - The minor version of the instance (i.e. x.**X**.x)
+* **Increment Version** - Integer - The increment version of the instance (i.e. x.x.**X** )
