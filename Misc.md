@@ -33,7 +33,7 @@
 	<incrementVersion>{ Increment Version }</incrementVersion>
 </version>
 ```
-* **Using Firefly 6** - Boolean - Whether the instance uses Firefly version 6
+* **Using Firefly 6** - String (yes/no) - Whether the instance uses Firefly version 6
 * **Major Version** - Integer - The major version of the instance (i.e. **X**.x.x)
 * **Minor Version** - Integer - The minor version of the instance (i.e. x.**X**.x)
 * **Increment Version** - Integer - The increment version of the instance (i.e. x.x.**X** )
