@@ -7,12 +7,14 @@
 ### Response
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<response exists="true" enabled="true">
+<response exists="{{ Exists }}" enabled="{{ Enabled }}">
 	<name>{ School Name }</name>
 	<address ssl="{ SSL }">{ Host }</address>
 	<installationId>{ Installation ID }</installationId>
 </response>
 ```
+* **Exists** - Whether the school code exists
+* **Enabled** - Whether the instance is enabled
 * **School Name** - Name of the school
 * **SSL** - Whether the host supports SSL
 * **Host** - The host / base API endpoint
