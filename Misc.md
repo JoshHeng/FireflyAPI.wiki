@@ -1,5 +1,5 @@
 # Misc
-## Get School Host
+## Get School Instance
 ### Request
 **GET** request to `https://appgateway.fireflysolutions.co.uk/appgateway/school/{ School Code }`
 * **School Code** - String - Code for the Firefly instance provided by the school. Needed to login to the app. Typically all capital letters.
