@@ -4,7 +4,7 @@
 **GET** request to `https://appgateway.fireflysolutions.co.uk/appgateway/school/{ School Code }`
 * **School Code** - String - Code for the Firefly instance provided by the school. Needed to login to the app. Typically all capital letters.
 
-### Response
+### Response (XML)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <response exists="{{ Exists }}" enabled="{{ Enabled }}">
@@ -24,7 +24,7 @@
 ### Request
 **GET** request to `/login/api/version`
 
-### Response
+### Response (XML)
 ```xml
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <version firefly6="{ Using Firefly 6 }">
