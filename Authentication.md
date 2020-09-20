@@ -1,8 +1,14 @@
 # Authentication
+All requests are authenticated with the `ffauth_device_id` and `ffauth_secret` URL query parameters
+
 ## Getting a Token (Uses Web Browser)
+
 First, you must visit your school instance online using a standard browser and log in as you would normally. Then make the request below in the **same authenticated browser** (you only need to change the URL).
+
 ### Request
 **GET** request to `/Login/api/gettoken?ffauth_device_id={ Device ID }&ffauth_secret=&device_id={ Device ID }&app_id={ App ID}`
+> The URL `/login/login.aspx?prelogin=https%3a%2f%2fhullcollegiate.fireflycloud.net%2FLogin%2Fapi%2Fgettoken%3Fffauth_device_id%3D{ Device ID }%26ffauth_secret%3D%26device_id%3D{ Device ID }%26app_id%3D{ App ID }` can also be used if not already logged in
+
 * **Host** - String - The host/base endpoint of the instance, typically something like `https://school.fireflycloud.net`
 * **Device ID** - String - A random string which is used to identify the device. It should be unique
 * **App ID** - String - A string which is used to identify the app in the `Account Settings/Apps` tab on the main webpage dashboard in order to revoke access. The App ID for the default Student Planner for iOS is `ipad_tasks`
@@ -46,7 +52,7 @@ First, you must visit your school instance online using a standard browser and l
 * **Installation ID** - Integer - The ID of the instance across Firefly
 
 ## Verify Token
-***Note** - I wasn't able to verify the token in the same browser as the one that I obtained the token from. If this doesn't work, try using a private window or a different browser.*
+***Note** - Using the same browser as the one that obtained the token returns an invalid response. If this doesn't work, try using a private window or a different browser.*
 
 ### Request
 **GET** request to `/Login/api/verifytoken?ffauth_device_id={{ Device ID }}&ffauth_secret={{ Secret }}`
