@@ -7,7 +7,7 @@ First, you must visit your school instance online using a standard browser and l
 
 ### Request
 **GET** request to `/Login/api/gettoken?ffauth_device_id={ Device ID }&ffauth_secret=&device_id={ Device ID }&app_id={ App ID}`
-> The URL `/login/login.aspx?prelogin=https%3a%2f%2fhullcollegiate.fireflycloud.net%2FLogin%2Fapi%2Fgettoken%3Fffauth_device_id%3D{ Device ID }%26ffauth_secret%3D%26device_id%3D{ Device ID }%26app_id%3D{ App ID }` can also be used if not already logged in
+> The URL `/login/login.aspx?prelogin={ Get Token Endpoint URL }` can also be used if not already logged in. This will ask the user to login, then redirect them to the token endpoint
 
 * **Host** - String - The host/base endpoint of the instance, typically something like `https://school.fireflycloud.net`
 * **Device ID** - String - A random string which is used to identify the device. It should be unique
