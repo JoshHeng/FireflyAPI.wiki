@@ -6,7 +6,7 @@ All requests are authenticated with the `ffauth_device_id` and `ffauth_secret` U
 First, you must visit your school instance online using a standard browser and log in as you would normally. Then make the request below in the **same authenticated browser** (you only need to change the URL).
 
 ### Request
-**GET** request to `/Login/api/gettoken?ffauth_device_id={ Device ID }&ffauth_secret=&device_id={ Device ID }&app_id={ App ID}`
+**GET** request to `/Login/api/gettoken?ffauth_device_id={ Device ID }&ffauth_secret=&device_id={ Device ID }&app_id={ App ID }`
 > The URL `/login/login.aspx?prelogin={ Get Token Endpoint URL }` can also be used if not already logged in. This will ask the user to login, then redirect them to the token endpoint
 
 * **Host** - String - The host/base endpoint of the instance, typically something like `https://school.fireflycloud.net`
