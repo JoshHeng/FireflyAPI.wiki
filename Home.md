@@ -9,3 +9,11 @@ The request endpoint is the URL of the Firefly instance (e.g. `https://host.fire
 
 ## Examples
 The repository includes example Node.JS code. Please see README.md for more details.
+
+## Contents
+| Name | Description |
+| --- | --- |
+| [Misc](Misc) | Misc requests that don't require authentication |
+| [Authentication](Authentication) | How to authenticate and manage your token |
+| [GraphQL Queries](GraphQL) | GraphQL queries - includes timetable and host configuration |
+| [Tasks](Tasks) | Retrieving Tasks |

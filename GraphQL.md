@@ -1,4 +1,4 @@
-# General GraphQL
+# GraphQL Queries
 Most data (except from tasks) are handled through the GraphQL endpoint
 
 ## Request
