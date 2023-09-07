@@ -12,7 +12,7 @@ Allows for easy sorting and returns the task information without needing to do a
   "ownerType": "OnlySetters",
   "page": 0,
   "pageSize": 100,
-  "sortingCriteria": [
+  "filter.sortingCriteria": [
     {
       "column": "DueDate",
       "order": "Descending"
